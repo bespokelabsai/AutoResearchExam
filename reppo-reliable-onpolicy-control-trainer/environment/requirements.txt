@@ -1,6 +1,6 @@
 --index-url https://download.pytorch.org/whl/cpu
 --extra-index-url https://pypi.org/simple
-filelock==3.32.3
+filelock==4.3.0
 fsspec==2026.7.0
 Jinja2==3.1.6
 MarkupSafe==3.0.3
